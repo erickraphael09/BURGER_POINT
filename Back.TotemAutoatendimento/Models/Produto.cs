@@ -4,51 +4,34 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace Back.TotemAutoatendimento.Models
+namespace Back.BURGER_POINT.Models
 {
     public class Produto
     {
-        private int _idProduto;
-        private string _nome;
-        private string _descricao;
-        private decimal _preco;
-        private string _imagem;
-        private int _idCategoria;
+        private int Id_produto;
 
-        public int IdProduto
-        {
-            get => _idProduto;
-            set => _idProduto = value;
-        }
+        private string Nome;
 
-        public string Nome
-        {
-            get => _nome;
-            set => _nome = value;
-        }
+        private string Descricao;
 
-        public string Descricao
-        {
-            get => _descricao;
-            set => _descricao = value;
-        }
+        private decimal Preco;
 
-        public decimal Preco
-        {
-            get => _preco;
-            set => _preco = value;
-        }
+        private int Id_categoria;
 
-        public string Imagem
-        {
-            get => _imagem;
-            set => _imagem = value;
-        }
+        private int Categoria;
 
-        public int IdCategoria
-        {
-            get => _idCategoria;
-            set => _idCategoria = value;
-        }
+        public string Imagem;
+
+        public bool Disponivel;
+
+
+        public int id_produto { get; set; }
+        public string nome { get; set; }
+        public string descricao { get; set; }
+        public decimal preco { get; set; }
+        public int id_categoria { get; set; }
+        public string categoria { get; set; }
+        public string imagem { get; set; }
+        public bool disponivel { get; set; } = true;
     }
 }

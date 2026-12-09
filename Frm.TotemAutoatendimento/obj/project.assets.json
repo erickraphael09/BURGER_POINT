@@ -88,17 +88,17 @@
           "buildTransitive/net8.0/_._": {}
         }
       },
-      "Back.TotemAutoatendimento/1.0.0": {
+      "Back.BURGER_POINT/1.0.0": {
         "type": "project",
         "framework": ".NETCoreApp,Version=v8.0",
         "dependencies": {
           "MySqlConnector": "3.0.0"
         },
         "compile": {
-          "bin/placeholder/Back.TotemAutoatendimento.dll": {}
+          "bin/placeholder/Back.BURGER_POINT.dll": {}
         },
         "runtime": {
-          "bin/placeholder/Back.TotemAutoatendimento.dll": {}
+          "bin/placeholder/Back.BURGER_POINT.dll": {}
         }
       }
     }
@@ -296,32 +296,37 @@
         "useSharedDesignerContext.txt"
       ]
     },
-    "Back.TotemAutoatendimento/1.0.0": {
+    "Back.BURGER_POINT/1.0.0": {
       "type": "project",
-      "path": "../Back.TotemAutoatendimento/Back.TotemAutoatendimento.csproj",
-      "msbuildProject": "../Back.TotemAutoatendimento/Back.TotemAutoatendimento.csproj"
+      "path": "../Back.TotemAutoatendimento/Back.BURGER_POINT.csproj",
+      "msbuildProject": "../Back.TotemAutoatendimento/Back.BURGER_POINT.csproj"
     }
   },
   "projectFileDependencyGroups": {
     "net8.0-windows": [
-      "Back.TotemAutoatendimento >= 1.0.0",
+      "Back.BURGER_POINT >= 1.0.0",
       "ReaLTaiizor >= 3.8.2.1"
     ]
   },
   "packageFolders": {
-    "C:\\Users\\Giovanni\\.nuget\\packages\\": {}
+    "C:\\Users\\ADM\\.nuget\\packages\\": {},
+    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Giovanni\\source\\repos\\tds.TotemAutoatendimento\\Frm.TotemAutoatendimento\\Frm.TotemAutoatendimento.csproj",
-      "projectName": "Frm.TotemAutoatendimento",
-      "projectPath": "C:\\Users\\Giovanni\\source\\repos\\tds.TotemAutoatendimento\\Frm.TotemAutoatendimento\\Frm.TotemAutoatendimento.csproj",
-      "packagesPath": "C:\\Users\\Giovanni\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Giovanni\\source\\repos\\tds.TotemAutoatendimento\\Frm.TotemAutoatendimento\\obj\\",
+      "projectUniqueName": "C:\\Users\\ADM\\source\\repos\\tds.BURGER_POINT\\Frm.TotemAutoatendimento\\Frm.BURGER_POINT.csproj",
+      "projectName": "Frm.BURGER_POINT",
+      "projectPath": "C:\\Users\\ADM\\source\\repos\\tds.BURGER_POINT\\Frm.TotemAutoatendimento\\Frm.BURGER_POINT.csproj",
+      "packagesPath": "C:\\Users\\ADM\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\ADM\\source\\repos\\tds.BURGER_POINT\\Frm.TotemAutoatendimento\\obj\\",
       "projectStyle": "PackageReference",
+      "fallbackFolders": [
+        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+      ],
       "configFilePaths": [
-        "C:\\Users\\Giovanni\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\ADM\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
       "originalTargetFrameworks": [
@@ -329,6 +334,7 @@
       ],
       "sources": {
         "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+        "C:\\Program Files\\dotnet\\library-packs": {},
         "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {
@@ -336,8 +342,8 @@
           "framework": "net8.0-windows7.0",
           "targetAlias": "net8.0-windows",
           "projectReferences": {
-            "C:\\Users\\Giovanni\\source\\repos\\tds.TotemAutoatendimento\\Back.TotemAutoatendimento\\Back.TotemAutoatendimento.csproj": {
-              "projectPath": "C:\\Users\\Giovanni\\source\\repos\\tds.TotemAutoatendimento\\Back.TotemAutoatendimento\\Back.TotemAutoatendimento.csproj"
+            "C:\\Users\\ADM\\source\\repos\\tds.BURGER_POINT\\Back.TotemAutoatendimento\\Back.BURGER_POINT.csproj": {
+              "projectPath": "C:\\Users\\ADM\\source\\repos\\tds.BURGER_POINT\\Back.TotemAutoatendimento\\Back.BURGER_POINT.csproj"
             }
           }
         }
@@ -383,7 +389,7 @@
             "privateAssets": "none"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.403/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.401/PortableRuntimeIdentifierGraph.json"
       }
     }
   }
