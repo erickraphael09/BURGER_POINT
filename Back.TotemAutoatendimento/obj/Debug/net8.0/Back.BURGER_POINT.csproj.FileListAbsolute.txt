@@ -1,6 +1,0 @@
-C:\Users\ADM\source\repos\tds.BURGER_POINT\Back.TotemAutoatendimento\obj\Debug\net8.0\Back.BURGER_POINT.csproj.AssemblyReference.cache
-C:\Users\ADM\source\repos\tds.BURGER_POINT\Back.TotemAutoatendimento\obj\Debug\net8.0\Back.BURGER_POINT.GeneratedMSBuildEditorConfig.editorconfig
-C:\Users\ADM\source\repos\tds.BURGER_POINT\Back.TotemAutoatendimento\obj\Debug\net8.0\Back.BURGER_POINT.AssemblyInfoInputs.cache
-C:\Users\ADM\source\repos\tds.BURGER_POINT\Back.TotemAutoatendimento\obj\Debug\net8.0\Back.BURGER_POINT.AssemblyInfo.cs
-C:\Users\ADM\source\repos\tds.BURGER_POINT\Back.TotemAutoatendimento\obj\Debug\net8.0\Back.BURGER_POINT.csproj.CoreCompileInputs.cache
-C:\Users\ADM\source\repos\tds.BURGER_POINT\Back.TotemAutoatendimento\obj\Debug\net8.0\Back.BURGER_POINT.sourcelink.json

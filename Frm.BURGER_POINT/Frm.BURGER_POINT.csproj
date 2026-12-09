@@ -13,7 +13,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\Back.TotemAutoatendimento\Back.BURGER_POINT.csproj" />
+    <ProjectReference Include="..\Back.BURGER_POINT\Back.BURGER_POINT.csproj" />
   </ItemGroup>
 
   <ItemGroup>
@@ -38,3 +38,4 @@
   </ItemGroup>
 
 </Project>
+

@@ -8,5 +8,6 @@ namespace Back.BURGER_POINT.Repositories
 {
     internal class PedidoRepository
     {
+
     }
 }
