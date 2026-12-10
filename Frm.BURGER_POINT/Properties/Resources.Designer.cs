@@ -8,7 +8,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace Frm.TotemAutoatendimento.Properties {
+namespace Frm.BURGER_POINT.Properties {
     using System;
     
     
@@ -39,7 +39,7 @@ namespace Frm.TotemAutoatendimento.Properties {
         internal static global::System.Resources.ResourceManager ResourceManager {
             get {
                 if (object.ReferenceEquals(resourceMan, null)) {
-                    global::System.Resources.ResourceManager temp = new global::System.Resources.ResourceManager("Frm.TotemAutoatendimento.Properties.Resources", typeof(Resources).Assembly);
+                    global::System.Resources.ResourceManager temp = new global::System.Resources.ResourceManager("Frm.BURGER_POINT.Properties.Resources", typeof(Resources).Assembly);
                     resourceMan = temp;
                 }
                 return resourceMan;
@@ -63,9 +63,9 @@ namespace Frm.TotemAutoatendimento.Properties {
         /// <summary>
         ///   Consulta um recurso localizado do tipo System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap catBatata {
+        internal static System.Drawing.Bitmap Banner_moderno_do_Berger_Point {
             get {
-                object obj = ResourceManager.GetObject("catBatata", resourceCulture);
+                object obj = ResourceManager.GetObject("Banner moderno do Berger Point", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -73,9 +73,9 @@ namespace Frm.TotemAutoatendimento.Properties {
         /// <summary>
         ///   Consulta um recurso localizado do tipo System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap catBebida {
+        internal static System.Drawing.Bitmap cabecalho_sem_espaco {
             get {
-                object obj = ResourceManager.GetObject("catBebida", resourceCulture);
+                object obj = ResourceManager.GetObject("cabecalho_sem_espaco", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -83,9 +83,9 @@ namespace Frm.TotemAutoatendimento.Properties {
         /// <summary>
         ///   Consulta um recurso localizado do tipo System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap catBurguer {
+        internal static System.Drawing.Bitmap cabecalho_sem_espaco1 {
             get {
-                object obj = ResourceManager.GetObject("catBurguer", resourceCulture);
+                object obj = ResourceManager.GetObject("cabecalho_sem_espaco1", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -93,9 +93,9 @@ namespace Frm.TotemAutoatendimento.Properties {
         /// <summary>
         ///   Consulta um recurso localizado do tipo System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap catSobremesa {
+        internal static System.Drawing.Bitmap confirmado {
             get {
-                object obj = ResourceManager.GetObject("catSobremesa", resourceCulture);
+                object obj = ResourceManager.GetObject("confirmado", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -103,9 +103,9 @@ namespace Frm.TotemAutoatendimento.Properties {
         /// <summary>
         ///   Consulta um recurso localizado do tipo System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap icoCancel {
+        internal static System.Drawing.Bitmap iconedoidao {
             get {
-                object obj = ResourceManager.GetObject("icoCancel", resourceCulture);
+                object obj = ResourceManager.GetObject("iconedoidao", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -113,9 +113,9 @@ namespace Frm.TotemAutoatendimento.Properties {
         /// <summary>
         ///   Consulta um recurso localizado do tipo System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap logoAutoatendimento {
+        internal static System.Drawing.Bitmap iconemaluco {
             get {
-                object obj = ResourceManager.GetObject("logoAutoatendimento", resourceCulture);
+                object obj = ResourceManager.GetObject("iconemaluco", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -123,9 +123,39 @@ namespace Frm.TotemAutoatendimento.Properties {
         /// <summary>
         ///   Consulta um recurso localizado do tipo System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap logoAutoatendimentoInicial {
+        internal static System.Drawing.Bitmap Logo_Burger_Point_em_Estilo_3D_Glossy {
             get {
-                object obj = ResourceManager.GetObject("logoAutoatendimentoInicial", resourceCulture);
+                object obj = ResourceManager.GetObject("Logo Burger Point em Estilo 3D Glossy", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Consulta um recurso localizado do tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap Logo_de_Hambúrguer_Burger_Point {
+            get {
+                object obj = ResourceManager.GetObject("Logo de Hambúrguer Burger Point", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Consulta um recurso localizado do tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap logo_sem_fundo {
+            get {
+                object obj = ResourceManager.GetObject("logo_sem_fundo", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Consulta um recurso localizado do tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap logo_transparente {
+            get {
+                object obj = ResourceManager.GetObject("logo_transparente", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }

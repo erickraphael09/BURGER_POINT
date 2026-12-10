@@ -12,7 +12,7 @@ namespace Back.BURGER_POINT.Repositories
     {
 
         // String de conexão com os dados do servidor MySQL/MariaDB
-        private static readonly string stringDeConexao = "Server=192.168.15.184;Port=3306;Database=BURGER_POINT;Uid=admin;Pwd=123456;SslMode=None;Connection Timeout=15;";
+        private static readonly string stringDeConexao = "Server=localhost;Port=3306;Database=BURGER_POINT;Uid=root;Pwd=;";
 
         /// <summary>
         /// Testa a conexão com o banco de dados e exibe a versão atual.
@@ -133,6 +133,10 @@ namespace Back.BURGER_POINT.Repositories
                 throw;
             }
 
+        }
+        public static MySqlConnection ObterConexao()
+        {
+            return new MySqlConnection(stringDeConexao);
         }
     }
 }

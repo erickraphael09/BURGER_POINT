@@ -118,25 +118,34 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
-  <data name="catBatata" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\img\catBatata.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  <data name="logo_sem_fundo" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\logo_sem_fundo.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="catBebida" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\img\catBebida.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  <data name="confirmado" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\confirmado.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="catBurguer" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\img\catBurguer.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  <data name="cabecalho_sem_espaco" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\cabecalho_sem_espaco.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="catSobremesa" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\img\catSobremesa.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  <data name="iconemaluco" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\iconemaluco.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="icoCancel" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\img\icoCancel.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  <data name="logo_transparente" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\logo_transparente.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="logoAutoatendimento" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\img\logoAutoatendimento.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  <data name="Banner moderno do Berger Point" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Banner moderno do Berger Point.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="logoAutoatendimentoInicial" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\img\logoAutoatendimentoInicial.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  <data name="iconedoidao" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\iconedoidao.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Logo Burger Point em Estilo 3D Glossy" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Logo Burger Point em Estilo 3D Glossy.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Logo de Hambúrguer Burger Point" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Logo de Hambúrguer Burger Point.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="cabecalho_sem_espaco1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\cabecalho_sem_espaco1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
 </root>
