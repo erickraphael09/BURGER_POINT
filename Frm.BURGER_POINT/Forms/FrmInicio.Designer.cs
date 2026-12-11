@@ -31,8 +31,8 @@
             pictureBox1 = new PictureBox();
             label1 = new Label();
             label2 = new Label();
-            button1 = new Button();
-            button2 = new Button();
+            btnComerAqui = new Button();
+            btnParaViagem = new Button();
             pictureBox2 = new PictureBox();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox2).BeginInit();
@@ -68,25 +68,25 @@
             label2.TabIndex = 2;
             label2.Text = "Toque para iniciar o pedido";
             // 
-            // button1
+            // btnComerAqui
             // 
-            button1.BackColor = Color.FromArgb(244, 179, 66);
-            button1.Location = new Point(276, 250);
-            button1.Name = "button1";
-            button1.Size = new Size(102, 49);
-            button1.TabIndex = 3;
-            button1.Text = "Comer Aqui";
-            button1.UseVisualStyleBackColor = false;
+            btnComerAqui.BackColor = Color.FromArgb(244, 179, 66);
+            btnComerAqui.Location = new Point(276, 250);
+            btnComerAqui.Name = "btnComerAqui";
+            btnComerAqui.Size = new Size(102, 49);
+            btnComerAqui.TabIndex = 3;
+            btnComerAqui.Text = "Comer Aqui";
+            btnComerAqui.UseVisualStyleBackColor = false;
             // 
-            // button2
+            // btnParaViagem
             // 
-            button2.ForeColor = Color.FromArgb(244, 179, 66);
-            button2.Location = new Point(412, 250);
-            button2.Name = "button2";
-            button2.Size = new Size(122, 49);
-            button2.TabIndex = 4;
-            button2.Text = "Para Viagem";
-            button2.UseVisualStyleBackColor = false;
+            btnParaViagem.ForeColor = Color.FromArgb(244, 179, 66);
+            btnParaViagem.Location = new Point(412, 250);
+            btnParaViagem.Name = "btnParaViagem";
+            btnParaViagem.Size = new Size(122, 49);
+            btnParaViagem.TabIndex = 4;
+            btnParaViagem.Text = "Para Viagem";
+            btnParaViagem.UseVisualStyleBackColor = false;
             // 
             // pictureBox2
             // 
@@ -97,6 +97,7 @@
             pictureBox2.SizeMode = PictureBoxSizeMode.StretchImage;
             pictureBox2.TabIndex = 5;
             pictureBox2.TabStop = false;
+            pictureBox2.Click += pictureBox2_Click_1;
             // 
             // FrmInicio
             // 
@@ -105,8 +106,8 @@
             BackColor = Color.FromArgb(21, 28, 46);
             ClientSize = new Size(800, 398);
             Controls.Add(pictureBox2);
-            Controls.Add(button2);
-            Controls.Add(button1);
+            Controls.Add(btnParaViagem);
+            Controls.Add(btnComerAqui);
             Controls.Add(label2);
             Controls.Add(label1);
             Controls.Add(pictureBox1);
@@ -123,8 +124,8 @@
         private PictureBox pictureBox1;
         private Label label1;
         private Label label2;
-        private Button button1;
-        private Button button2;
+        private Button btnComerAqui;
+        private Button btnParaViagem;
         private PictureBox pictureBox2;
     }
 }

@@ -1,9 +1,8 @@
-﻿using Back.BURGER_POINT.Models;
+﻿
+using Back.BURGER_POINT.Models;
 using System;
 using System.Collections.Generic;
 using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 
 namespace Back.BURGER_POINT.Services
 {
@@ -16,7 +15,9 @@ namespace Back.BURGER_POINT.Services
             if (quantidade <= 0)
                 throw new ArgumentException("Quantidade inválida.");
 
-            var item = Itens.FirstOrDefault(i => i.id_produto == produto.id_produto);
+            var item = Itens.FirstOrDefault(
+                i => i.id_produto == produto.id_produto
+            );
 
             if (item != null)
                 item.quantidade += quantidade;
@@ -35,7 +36,10 @@ namespace Back.BURGER_POINT.Services
             if (quantidade <= 0)
                 throw new ArgumentException("Quantidade inválida.");
 
-            var item = Itens.FirstOrDefault(i => i.id_produto == idProduto);
+            var item = Itens.FirstOrDefault(
+                i => i.id_produto == idProduto
+            );
+
             if (item != null)
                 item.quantidade = quantidade;
         }

@@ -35,20 +35,21 @@
             button3 = new Button();
             button4 = new Button();
             button5 = new Button();
-            panel1 = new Panel();
+            pnl = new Panel();
             label8 = new Label();
-            button6 = new Button();
-            label7 = new Label();
+            btnConfirmar = new Button();
+            lblTotal = new Label();
             label6 = new Label();
-            panel2 = new Panel();
-            label5 = new Label();
-            label4 = new Label();
-            label3 = new Label();
+            pnlCarrinho = new Panel();
+            lblVazio2 = new Label();
+            lblVazio1 = new Label();
+            lblQtdItens = new Label();
             label2 = new Label();
-            flowLayoutPanel1 = new FlowLayoutPanel();
+            flpProdutos = new FlowLayoutPanel();
+            flpCarrinho = new FlowLayoutPanel();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
-            panel1.SuspendLayout();
-            panel2.SuspendLayout();
+            pnl.SuspendLayout();
+            pnlCarrinho.SuspendLayout();
             SuspendLayout();
             // 
             // pictureBox1
@@ -116,95 +117,96 @@
             button5.Text = "Sobremesas";
             button5.UseVisualStyleBackColor = true;
             // 
-            // panel1
+            // pnl
             // 
-            panel1.Controls.Add(label8);
-            panel1.Controls.Add(button6);
-            panel1.Controls.Add(label7);
-            panel1.Controls.Add(label6);
-            panel1.Controls.Add(panel2);
-            panel1.Controls.Add(label3);
-            panel1.Controls.Add(label2);
-            panel1.Location = new Point(536, 63);
-            panel1.Name = "panel1";
-            panel1.Size = new Size(265, 403);
-            panel1.TabIndex = 7;
+            pnl.Controls.Add(flpCarrinho);
+            pnl.Controls.Add(label8);
+            pnl.Controls.Add(btnConfirmar);
+            pnl.Controls.Add(lblTotal);
+            pnl.Controls.Add(label6);
+            pnl.Controls.Add(pnlCarrinho);
+            pnl.Controls.Add(lblQtdItens);
+            pnl.Controls.Add(label2);
+            pnl.Location = new Point(536, 63);
+            pnl.Name = "pnl";
+            pnl.Size = new Size(326, 479);
+            pnl.TabIndex = 7;
             // 
             // label8
             // 
             label8.AutoSize = true;
             label8.Font = new Font("Segoe UI", 8.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label8.ForeColor = SystemColors.AppWorkspace;
-            label8.Location = new Point(19, 376);
+            label8.Location = new Point(14, 459);
             label8.Name = "label8";
             label8.Size = new Size(236, 13);
             label8.TabIndex = 6;
             label8.Text = "A venda sera apenas simulada nesse escopo.";
             // 
-            // button6
+            // btnConfirmar
             // 
-            button6.Location = new Point(24, 339);
-            button6.Name = "button6";
-            button6.Size = new Size(231, 34);
-            button6.TabIndex = 5;
-            button6.Text = "Confirmar Pedido";
-            button6.UseVisualStyleBackColor = true;
+            btnConfirmar.Location = new Point(14, 423);
+            btnConfirmar.Name = "btnConfirmar";
+            btnConfirmar.Size = new Size(302, 34);
+            btnConfirmar.TabIndex = 5;
+            btnConfirmar.Text = "Confirmar Pedido";
+            btnConfirmar.UseVisualStyleBackColor = true;
             // 
-            // label7
+            // lblTotal
             // 
-            label7.AutoSize = true;
-            label7.Font = new Font("Segoe UI", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label7.Location = new Point(205, 308);
-            label7.Name = "label7";
-            label7.Size = new Size(63, 20);
-            label7.TabIndex = 4;
-            label7.Text = "R$ 0,00";
+            lblTotal.AutoSize = true;
+            lblTotal.Font = new Font("Segoe UI", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblTotal.Location = new Point(253, 392);
+            lblTotal.Name = "lblTotal";
+            lblTotal.Size = new Size(63, 20);
+            lblTotal.TabIndex = 4;
+            lblTotal.Text = "R$ 0,00";
             // 
             // label6
             // 
             label6.AutoSize = true;
-            label6.Location = new Point(3, 312);
+            label6.Location = new Point(3, 396);
             label6.Name = "label6";
             label6.Size = new Size(92, 15);
             label6.TabIndex = 3;
             label6.Text = "Total do pedido:";
             // 
-            // panel2
+            // pnlCarrinho
             // 
-            panel2.Controls.Add(label5);
-            panel2.Controls.Add(label4);
-            panel2.Location = new Point(14, 47);
-            panel2.Name = "panel2";
-            panel2.Size = new Size(241, 66);
-            panel2.TabIndex = 2;
+            pnlCarrinho.Controls.Add(lblVazio2);
+            pnlCarrinho.Controls.Add(lblVazio1);
+            pnlCarrinho.Location = new Point(14, 47);
+            pnlCarrinho.Name = "pnlCarrinho";
+            pnlCarrinho.Size = new Size(302, 66);
+            pnlCarrinho.TabIndex = 2;
             // 
-            // label5
+            // lblVazio2
             // 
-            label5.AutoSize = true;
-            label5.Location = new Point(21, 32);
-            label5.Name = "label5";
-            label5.Size = new Size(199, 15);
-            label5.TabIndex = 1;
-            label5.Text = "Adicione um produto para começar.";
+            lblVazio2.AutoSize = true;
+            lblVazio2.Location = new Point(54, 32);
+            lblVazio2.Name = "lblVazio2";
+            lblVazio2.Size = new Size(199, 15);
+            lblVazio2.TabIndex = 1;
+            lblVazio2.Text = "Adicione um produto para começar.";
             // 
-            // label4
+            // lblVazio1
             // 
-            label4.AutoSize = true;
-            label4.Location = new Point(42, 17);
-            label4.Name = "label4";
-            label4.Size = new Size(158, 15);
-            label4.TabIndex = 0;
-            label4.Text = "Seu pedido ainda esta vazio. ";
+            lblVazio1.AutoSize = true;
+            lblVazio1.Location = new Point(72, 17);
+            lblVazio1.Name = "lblVazio1";
+            lblVazio1.Size = new Size(158, 15);
+            lblVazio1.TabIndex = 0;
+            lblVazio1.Text = "Seu pedido ainda esta vazio. ";
             // 
-            // label3
+            // lblQtdItens
             // 
-            label3.AutoSize = true;
-            label3.Font = new Font("Segoe UI", 8.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label3.Location = new Point(214, 20);
-            label3.Name = "label3";
-            label3.Size = new Size(41, 13);
-            label3.TabIndex = 1;
-            label3.Text = "0 Itens";
+            lblQtdItens.AutoSize = true;
+            lblQtdItens.Font = new Font("Segoe UI", 8.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblQtdItens.Location = new Point(275, 20);
+            lblQtdItens.Name = "lblQtdItens";
+            lblQtdItens.Size = new Size(41, 13);
+            lblQtdItens.TabIndex = 1;
+            lblQtdItens.Text = "0 Itens";
             // 
             // label2
             // 
@@ -216,21 +218,32 @@
             label2.TabIndex = 0;
             label2.Text = "Seu Pedido";
             // 
-            // flowLayoutPanel1
+            // flpProdutos
             // 
-            flowLayoutPanel1.AutoScroll = true;
-            flowLayoutPanel1.Location = new Point(-6, 118);
-            flowLayoutPanel1.Name = "flowLayoutPanel1";
-            flowLayoutPanel1.Size = new Size(539, 348);
-            flowLayoutPanel1.TabIndex = 8;
+            flpProdutos.AutoScroll = true;
+            flpProdutos.Location = new Point(-6, 118);
+            flpProdutos.Name = "flpProdutos";
+            flpProdutos.Size = new Size(539, 424);
+            flpProdutos.TabIndex = 8;
+            flpProdutos.Paint += flowLayoutPanel1_Paint;
+            // 
+            // flpCarrinho
+            // 
+            flpCarrinho.AutoScroll = true;
+            flpCarrinho.FlowDirection = FlowDirection.TopDown;
+            flpCarrinho.Location = new Point(44, 119);
+            flpCarrinho.Name = "flpCarrinho";
+            flpCarrinho.Size = new Size(300, 260);
+            flpCarrinho.TabIndex = 7;
+            flpCarrinho.WrapContents = false;
             // 
             // FrmPedido
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(800, 458);
-            Controls.Add(flowLayoutPanel1);
-            Controls.Add(panel1);
+            ClientSize = new Size(864, 544);
+            Controls.Add(flpProdutos);
+            Controls.Add(pnl);
             Controls.Add(button5);
             Controls.Add(button4);
             Controls.Add(button3);
@@ -240,11 +253,12 @@
             Controls.Add(pictureBox1);
             Name = "FrmPedido";
             Text = "FrmPedido";
+            Load += FrmPedido_Load;
             ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
-            panel1.ResumeLayout(false);
-            panel1.PerformLayout();
-            panel2.ResumeLayout(false);
-            panel2.PerformLayout();
+            pnl.ResumeLayout(false);
+            pnl.PerformLayout();
+            pnlCarrinho.ResumeLayout(false);
+            pnlCarrinho.PerformLayout();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -258,16 +272,17 @@
         private Button button3;
         private Button button4;
         private Button button5;
-        private Panel panel1;
-        private Label label3;
+        private Panel pnl;
+        private Label lblQtdItens;
         private Label label2;
-        private Label label7;
+        private Label lblTotal;
         private Label label6;
-        private Panel panel2;
-        private Label label5;
-        private Label label4;
+        private Panel pnlCarrinho;
+        private Label lblVazio2;
+        private Label lblVazio1;
         private Label label8;
-        private Button button6;
-        private FlowLayoutPanel flowLayoutPanel1;
+        private Button btnConfirmar;
+        private FlowLayoutPanel flpProdutos;
+        private FlowLayoutPanel flpCarrinho;
     }
 }

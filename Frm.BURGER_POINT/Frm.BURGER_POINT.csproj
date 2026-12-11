@@ -1,4 +1,6 @@
-﻿<Project Sdk="Microsoft.NET.Sdk">
+﻿
+
+<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
     <OutputType>WinExe</OutputType>
@@ -6,6 +8,7 @@
     <Nullable>enable</Nullable>
     <UseWindowsForms>true</UseWindowsForms>
     <ImplicitUsings>enable</ImplicitUsings>
+    <StartupObject>Frm.BURGER_POINT.Program</StartupObject>
   </PropertyGroup>
 
   <ItemGroup>
@@ -14,10 +17,6 @@
 
   <ItemGroup>
     <ProjectReference Include="..\Back.BURGER_POINT\Back.BURGER_POINT.csproj" />
-  </ItemGroup>
-
-  <ItemGroup>
-    <Folder Include="IMG\" />
   </ItemGroup>
 
   <ItemGroup>
@@ -35,6 +34,12 @@
     </EmbeddedResource>
   </ItemGroup>
 
+	<ItemGroup>
+		<None Update="img\**\*">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</None>
+	</ItemGroup>
+	
 </Project>
 
 

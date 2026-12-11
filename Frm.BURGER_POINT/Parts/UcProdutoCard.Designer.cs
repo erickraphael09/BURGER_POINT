@@ -108,6 +108,7 @@
             Controls.Add(label1);
             Name = "CrtProdutoCard";
             Size = new Size(224, 239);
+            Load += CrtProdutoCard_Load;
             ((System.ComponentModel.ISupportInitialize)numericUpDown1).EndInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
             ResumeLayout(false);

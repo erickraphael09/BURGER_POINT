@@ -1,39 +1,23 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-
+﻿
 namespace Back.BURGER_POINT.Models
 {
     public class ItemPedido
     {
-        private int Id_item;
+        public int id_item { get; set; }
 
-        private int Id_pedido;
+        public int id_pedido { get; set; }
 
-        private int Id_produto;
+        public int id_produto { get; set; }
 
-        private int Quantidade;
+        public int quantidade { get; set; }
 
-        private decimal Preco_Unitario;
-
-
-        public int id_item {  get; set; }
-
-        public int id_pedido { get; set;  }
-
-        public int id_produto {  get; set; }
-        
-        public int quantidade {  get; set; }
-
-        public decimal preco_unitario {  get; set; }
+        public decimal preco_unitario { get; set; }
 
         public Produto Produto { get; set; }
-        
+
         public decimal Subtotal
         {
-            get { return Quantidade * preco_unitario; }
+            get { return quantidade * preco_unitario; }
         }
     }
 }

@@ -28,110 +28,110 @@
         /// </summary>
         private void InitializeComponent()
         {
-            label1 = new Label();
-            label2 = new Label();
-            label3 = new Label();
-            button1 = new Button();
-            button2 = new Button();
-            label4 = new Label();
-            button3 = new Button();
+            lblNome = new Label();
+            lblPreco = new Label();
+            lblQuantidade = new Label();
+            btnMais = new Button();
+            btnMenos = new Button();
+            lblSubtotal = new Label();
+            btnRemover = new Button();
             SuspendLayout();
             // 
-            // label1
+            // lblNome
             // 
-            label1.AutoSize = true;
-            label1.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label1.Location = new Point(3, 14);
-            label1.Name = "label1";
-            label1.Size = new Size(77, 21);
-            label1.TabIndex = 0;
-            label1.Text = "X-Burger";
+            lblNome.AutoSize = true;
+            lblNome.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblNome.Location = new Point(3, 6);
+            lblNome.Name = "lblNome";
+            lblNome.Size = new Size(77, 21);
+            lblNome.TabIndex = 0;
+            lblNome.Text = "X-Burger";
             // 
-            // label2
+            // lblPreco
             // 
-            label2.AutoSize = true;
-            label2.Location = new Point(3, 41);
-            label2.Name = "label2";
-            label2.Size = new Size(78, 15);
-            label2.TabIndex = 1;
-            label2.Text = "R$ 18,00 cada";
+            lblPreco.AutoSize = true;
+            lblPreco.Location = new Point(3, 28);
+            lblPreco.Name = "lblPreco";
+            lblPreco.Size = new Size(78, 15);
+            lblPreco.TabIndex = 1;
+            lblPreco.Text = "R$ 18,00 cada";
             // 
-            // label3
+            // lblQuantidade
             // 
-            label3.AutoSize = true;
-            label3.Font = new Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            label3.Location = new Point(194, 30);
-            label3.Name = "label3";
-            label3.Size = new Size(19, 21);
-            label3.TabIndex = 2;
-            label3.Text = "2";
+            lblQuantidade.AutoSize = true;
+            lblQuantidade.Font = new Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            lblQuantidade.Location = new Point(36, 44);
+            lblQuantidade.Name = "lblQuantidade";
+            lblQuantidade.Size = new Size(19, 21);
+            lblQuantidade.TabIndex = 2;
+            lblQuantidade.Text = "2";
             // 
-            // button1
+            // btnMais
             // 
-            button1.BackColor = Color.FromArgb(244, 179, 66);
-            button1.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            button1.Location = new Point(219, 28);
-            button1.Name = "button1";
-            button1.Size = new Size(40, 28);
-            button1.TabIndex = 3;
-            button1.Text = "+";
-            button1.UseVisualStyleBackColor = false;
+            btnMais.BackColor = Color.FromArgb(244, 179, 66);
+            btnMais.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnMais.Location = new Point(60, 42);
+            btnMais.Name = "btnMais";
+            btnMais.Size = new Size(28, 24);
+            btnMais.TabIndex = 3;
+            btnMais.Text = "+";
+            btnMais.UseVisualStyleBackColor = false;
             // 
-            // button2
+            // btnMenos
             // 
-            button2.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            button2.Location = new Point(150, 27);
-            button2.Name = "button2";
-            button2.Size = new Size(38, 28);
-            button2.TabIndex = 4;
-            button2.Text = "-";
-            button2.UseVisualStyleBackColor = true;
+            btnMenos.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnMenos.Location = new Point(3, 42);
+            btnMenos.Name = "btnMenos";
+            btnMenos.Size = new Size(28, 24);
+            btnMenos.TabIndex = 4;
+            btnMenos.Text = "-";
+            btnMenos.UseVisualStyleBackColor = true;
             // 
-            // label4
+            // lblSubtotal
             // 
-            label4.AutoSize = true;
-            label4.Font = new Font("Segoe UI", 11.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            label4.Location = new Point(340, 31);
-            label4.Name = "label4";
-            label4.Size = new Size(65, 20);
-            label4.TabIndex = 5;
-            label4.Text = "R$ 36,00";
+            lblSubtotal.AutoSize = true;
+            lblSubtotal.Font = new Font("Segoe UI", 11.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            lblSubtotal.Location = new Point(140, 44);
+            lblSubtotal.Name = "lblSubtotal";
+            lblSubtotal.Size = new Size(65, 20);
+            lblSubtotal.TabIndex = 5;
+            lblSubtotal.Text = "R$ 36,00";
             // 
-            // button3
+            // btnRemover
             // 
-            button3.BackColor = Color.Brown;
-            button3.Location = new Point(411, 28);
-            button3.Name = "button3";
-            button3.Size = new Size(41, 27);
-            button3.TabIndex = 6;
-            button3.Text = "X";
-            button3.UseVisualStyleBackColor = false;
+            btnRemover.BackColor = Color.Brown;
+            btnRemover.Location = new Point(225, 6);
+            btnRemover.Name = "btnRemover";
+            btnRemover.Size = new Size(28, 24);
+            btnRemover.TabIndex = 6;
+            btnRemover.Text = "X";
+            btnRemover.UseVisualStyleBackColor = false;
             // 
             // CtrItemPedido
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            Controls.Add(button3);
-            Controls.Add(label4);
-            Controls.Add(button2);
-            Controls.Add(button1);
-            Controls.Add(label3);
-            Controls.Add(label2);
-            Controls.Add(label1);
+            Controls.Add(btnRemover);
+            Controls.Add(lblSubtotal);
+            Controls.Add(btnMenos);
+            Controls.Add(btnMais);
+            Controls.Add(lblQuantidade);
+            Controls.Add(lblPreco);
+            Controls.Add(lblNome);
             Name = "CtrItemPedido";
-            Size = new Size(455, 70);
+            Size = new Size(338, 92);
             ResumeLayout(false);
             PerformLayout();
         }
 
         #endregion
 
-        private Label label1;
-        private Label label2;
-        private Label label3;
-        private Button button1;
-        private Button button2;
-        private Label label4;
-        private Button button3;
+        private Label lblNome;
+        private Label lblPreco;
+        private Label lblQuantidade;
+        private Button btnMais;
+        private Button btnMenos;
+        private Label lblSubtotal;
+        private Button btnRemover;
     }
 }
