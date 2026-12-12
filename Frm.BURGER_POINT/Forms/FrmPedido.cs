@@ -1,5 +1,4 @@
-﻿
-using Back.BURGER_POINT.Models;
+﻿using Back.BURGER_POINT.Models;
 using Back.BURGER_POINT.Repositories;
 using Back.BURGER_POINT.Services;
 using Frm.BURGER_POINT.Parts;
@@ -142,22 +141,32 @@ namespace Frm.BURGER_POINT.Forms
 
             if (resultado == DialogResult.Yes)
             {
-                _pedido.Limpar();
+                try
+                {
+                    int numero = _pedido.Finalizar("Balcão");
+                    AtualizarCarrinho();
 
-                AtualizarCarrinho();
-
-                MessageBox.Show(
-                    "Pedido confirmado com sucesso! Pode iniciar um novo pedido.",
-                    "Burger Point",
-                    MessageBoxButtons.OK,
-                    MessageBoxIcon.Information
-                );
+                    MessageBox.Show(
+                        $"Pedido confirmado!\nSua senha: {numero:D4}\nRetire no balcão.",
+                        "Burger Point",
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Information
+                    );
+                }
+                catch (Exception ex)
+                {
+                    MessageBox.Show(
+                        "Não foi possível gravar o pedido: " + ex.Message,
+                        "Erro",
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Error
+                    );
+                }
             }
         }
 
         private void pnl_Paint(object sender, PaintEventArgs e)
         {
-
         }
     }
 }
