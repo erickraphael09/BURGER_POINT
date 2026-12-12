@@ -154,5 +154,10 @@ namespace Frm.BURGER_POINT.Forms
                 );
             }
         }
+
+        private void pnl_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
     }
 }

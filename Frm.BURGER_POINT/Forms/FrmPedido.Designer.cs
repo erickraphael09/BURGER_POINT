@@ -36,6 +36,7 @@
             button4 = new Button();
             button5 = new Button();
             pnl = new Panel();
+            flpCarrinho = new FlowLayoutPanel();
             label8 = new Label();
             btnConfirmar = new Button();
             lblTotal = new Label();
@@ -46,7 +47,6 @@
             lblQtdItens = new Label();
             label2 = new Label();
             flpProdutos = new FlowLayoutPanel();
-            flpCarrinho = new FlowLayoutPanel();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             pnl.SuspendLayout();
             pnlCarrinho.SuspendLayout();
@@ -131,6 +131,17 @@
             pnl.Name = "pnl";
             pnl.Size = new Size(326, 479);
             pnl.TabIndex = 7;
+            pnl.Paint += pnl_Paint;
+            // 
+            // flpCarrinho
+            // 
+            flpCarrinho.AutoScroll = true;
+            flpCarrinho.FlowDirection = FlowDirection.TopDown;
+            flpCarrinho.Location = new Point(44, 119);
+            flpCarrinho.Name = "flpCarrinho";
+            flpCarrinho.Size = new Size(300, 260);
+            flpCarrinho.TabIndex = 7;
+            flpCarrinho.WrapContents = false;
             // 
             // label8
             // 
@@ -226,16 +237,6 @@
             flpProdutos.Size = new Size(539, 424);
             flpProdutos.TabIndex = 8;
             flpProdutos.Paint += flowLayoutPanel1_Paint;
-            // 
-            // flpCarrinho
-            // 
-            flpCarrinho.AutoScroll = true;
-            flpCarrinho.FlowDirection = FlowDirection.TopDown;
-            flpCarrinho.Location = new Point(44, 119);
-            flpCarrinho.Name = "flpCarrinho";
-            flpCarrinho.Size = new Size(300, 260);
-            flpCarrinho.TabIndex = 7;
-            flpCarrinho.WrapContents = false;
             // 
             // FrmPedido
             // 

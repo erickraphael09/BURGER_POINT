@@ -120,6 +120,7 @@
             Controls.Add(lblNome);
             Name = "CtrItemPedido";
             Size = new Size(338, 92);
+            Load += CtrItemPedido_Load;
             ResumeLayout(false);
             PerformLayout();
         }

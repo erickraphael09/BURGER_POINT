@@ -47,5 +47,10 @@ namespace Frm.BURGER_POINT.Parts
                 RemoverClicado?.Invoke(_item.id_produto);
             };
         }
+
+        private void CtrItemPedido_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }

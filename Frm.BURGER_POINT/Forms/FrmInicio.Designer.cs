@@ -113,6 +113,7 @@
             Controls.Add(pictureBox1);
             Name = "FrmInicio";
             Text = "FrmInicio";
+            Load += FrmInicio_Load;
             ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox2).EndInit();
             ResumeLayout(false);
