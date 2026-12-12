@@ -1,5 +1,5 @@
-﻿
-using Back.BURGER_POINT.Models;
+﻿using Back.BURGER_POINT.Models;
+using Back.BURGER_POINT.Repositories;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -9,6 +9,9 @@ namespace Back.BURGER_POINT.Services
     public class PedidoService
     {
         public List<ItemPedido> Itens { get; } = new List<ItemPedido>();
+
+        private readonly PedidoRepository _repositorio = new PedidoRepository();
+        private bool _finalizando;
 
         public void Adicionar(Produto produto, int quantidade)
         {
@@ -57,6 +60,33 @@ namespace Back.BURGER_POINT.Services
         public void Limpar()
         {
             Itens.Clear();
+        }
+
+        public int Finalizar(string formaPagamento)
+        {
+            if (Itens.Count == 0)
+                throw new InvalidOperationException("O pedido está vazio.");
+
+            if (_finalizando)
+                throw new InvalidOperationException("O pedido já está sendo finalizado.");
+
+            _finalizando = true;
+            try
+            {
+                var pedido = new Pedido
+                {
+                    forma_pagamento = formaPagamento,
+                    itens = new List<ItemPedido>(Itens)
+                };
+
+                int id = _repositorio.Registrar(pedido);
+                Limpar();
+                return id;
+            }
+            finally
+            {
+                _finalizando = false;
+            }
         }
     }
 }
